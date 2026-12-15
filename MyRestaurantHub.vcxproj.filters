@@ -1,0 +1,125 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ns0:Project xmlns:ns0="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <ns0:ItemGroup>
+    <ns0:Filter Include="Source Files">
+      <ns0:UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</ns0:UniqueIdentifier>
+      <ns0:Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</ns0:Extensions>
+    </ns0:Filter>
+    <ns0:Filter Include="Resource Files">
+      <ns0:UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</ns0:UniqueIdentifier>
+      <ns0:Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</ns0:Extensions>
+    </ns0:Filter>
+    <ns0:Filter Include="DataStructures">
+      <ns0:UniqueIdentifier>{7ca7d4a0-e8e7-4e03-a606-adcaa20c6c86}</ns0:UniqueIdentifier>
+    </ns0:Filter>
+    <ns0:Filter Include="Models">
+      <ns0:UniqueIdentifier>{214d7ff8-1b84-4628-9155-97f12082b724}</ns0:UniqueIdentifier>
+    </ns0:Filter>
+    <ns0:Filter Include="Managers">
+      <ns0:UniqueIdentifier>{c9363f86-f751-41cf-bf09-b716702bf409}</ns0:UniqueIdentifier>
+    </ns0:Filter>
+    <ns0:Filter Include="Utils">
+      <ns0:UniqueIdentifier>{573bc33d-0738-4154-b156-74fccc47f8eb}</ns0:UniqueIdentifier>
+    </ns0:Filter>
+    <ns0:Filter Include="ThirdParty">
+      <ns0:UniqueIdentifier>{b9f14a35-cb08-498d-9b17-be73d4bd38a9}</ns0:UniqueIdentifier>
+    </ns0:Filter>
+  </ns0:ItemGroup>
+  <ns0:ItemGroup>
+    <ns0:ClCompile Include="Main.cpp">
+      <ns0:Filter>Source Files</ns0:Filter>
+    </ns0:ClCompile>
+    <ns0:ClCompile Include="ThirdParty\sqlite\sqlite3.c">
+      <ns0:Filter>ThirdParty</ns0:Filter>
+    </ns0:ClCompile>
+  </ns0:ItemGroup>
+  <ns0:ItemGroup>
+    <ns0:ClInclude Include="DataStructures\Queue.h">
+      <ns0:Filter>DataStructures</ns0:Filter>
+    </ns0:ClInclude>
+    <ns0:ClInclude Include="DataStructures\Stack.h">
+      <ns0:Filter>DataStructures</ns0:Filter>
+    </ns0:ClInclude>
+    <ns0:ClInclude Include="DataStructures\DoublyLinkedList.h">
+      <ns0:Filter>DataStructures</ns0:Filter>
+    </ns0:ClInclude>
+    <ns0:ClInclude Include="DataStructures\CircularLinkedList.h">
+      <ns0:Filter>DataStructures</ns0:Filter>
+    </ns0:ClInclude>
+    <ns0:ClInclude Include="DataStructures\AVLTree.h">
+      <ns0:Filter>DataStructures</ns0:Filter>
+    </ns0:ClInclude>
+    <ns0:ClInclude Include="Managers\CheckoutService.h">
+      <ns0:Filter>Managers</ns0:Filter>
+    </ns0:ClInclude>
+    <ns0:ClInclude Include="Managers\Permissions.h">
+      <ns0:Filter>Managers</ns0:Filter>
+    </ns0:ClInclude>
+    <ns0:ClInclude Include="Managers\TableService.h">
+      <ns0:Filter>Managers</ns0:Filter>
+    </ns0:ClInclude>
+    <ns0:ClInclude Include="Utils\PasswordHasher.h">
+      <ns0:Filter>Utils</ns0:Filter>
+    </ns0:ClInclude>
+    <ns0:ClInclude Include="Utils\Repository.h">
+      <ns0:Filter>Utils</ns0:Filter>
+    </ns0:ClInclude>
+    <ns0:ClInclude Include="DataStructures\BST.h">
+      <ns0:Filter>DataStructures</ns0:Filter>
+    </ns0:ClInclude>
+    <ns0:ClInclude Include="DataStructures\HashMap.h">
+      <ns0:Filter>DataStructures</ns0:Filter>
+    </ns0:ClInclude>
+    <ns0:ClInclude Include="Models\MenuItem.h">
+      <ns0:Filter>Models</ns0:Filter>
+    </ns0:ClInclude>
+    <ns0:ClInclude Include="Models\Order.h">
+      <ns0:Filter>Models</ns0:Filter>
+    </ns0:ClInclude>
+    <ns0:ClInclude Include="Models\Customer.h">
+      <ns0:Filter>Models</ns0:Filter>
+    </ns0:ClInclude>
+    <ns0:ClInclude Include="Managers\MenuManager.h">
+      <ns0:Filter>Managers</ns0:Filter>
+    </ns0:ClInclude>
+    <ns0:ClInclude Include="Managers\OrderManager.h">
+      <ns0:Filter>Managers</ns0:Filter>
+    </ns0:ClInclude>
+    <ns0:ClInclude Include="Models\Transaction.h">
+      <ns0:Filter>Models</ns0:Filter>
+    </ns0:ClInclude>
+    <ns0:ClInclude Include="Managers\WaitlistManager.h">
+      <ns0:Filter>Managers</ns0:Filter>
+    </ns0:ClInclude>
+    <ns0:ClInclude Include="Managers\FeedbackManager.h">
+      <ns0:Filter>Managers</ns0:Filter>
+    </ns0:ClInclude>
+    <ns0:ClInclude Include="Managers\ReservationManager.h">
+      <ns0:Filter>Managers</ns0:Filter>
+    </ns0:ClInclude>
+    <ns0:ClInclude Include="Models\Feedback.h">
+      <ns0:Filter>Models</ns0:Filter>
+    </ns0:ClInclude>
+    <ns0:ClInclude Include="Models\Reservation.h">
+      <ns0:Filter>Models</ns0:Filter>
+    </ns0:ClInclude>
+    <ns0:ClInclude Include="Managers\AuthManager.h">
+      <ns0:Filter>Managers</ns0:Filter>
+    </ns0:ClInclude>
+    <ns0:ClInclude Include="Utils\FileHandler.h">
+      <ns0:Filter>Utils</ns0:Filter>
+    </ns0:ClInclude>
+    <ns0:ClInclude Include="Managers\PaymentManager.h">
+      <ns0:Filter>Managers</ns0:Filter>
+    </ns0:ClInclude>
+    <ns0:ClInclude Include="Models\User.h">
+      <ns0:Filter>Models</ns0:Filter>
+    </ns0:ClInclude>
+    <ns0:ClInclude Include="ThirdParty\sqlite\sqlite3.h">
+      <ns0:Filter>ThirdParty</ns0:Filter>
+    </ns0:ClInclude>
+    <ns0:ClInclude Include="Utils\Database.h">
+      <ns0:Filter>Utils</ns0:Filter>
+    </ns0:ClInclude>
+  </ns0:ItemGroup>
+<ns0:ClInclude Include="Utils\SqliteRepository.h"><ns0:Filter>Utils</ns0:Filter></ns0:ClInclude><ns0:ClInclude Include="Utils\Logging.h"><ns0:Filter>Utils</ns0:Filter></ns0:ClInclude><ns0:ClInclude Include="Utils\BackupManager.h"><ns0:Filter>Utils</ns0:Filter></ns0:ClInclude></ns0:Project>
